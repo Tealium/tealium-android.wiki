@@ -1,1 +1,1 @@
-Welcome to the tealium-android wiki!
+[Javadoc](Javadoc)
